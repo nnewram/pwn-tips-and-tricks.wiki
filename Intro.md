@@ -7,37 +7,37 @@ In this handbook several topics will be covered, the goal is to put as much info
 in a dense collection that is easy to come back to.
 
 ## General Topics
-* [Arbitrary Write](wiki/general/arbitrary-write)
-* [Arbitrary Read](wiki/general/arbitrary-read)
-* [Limited Write](wiki/general/limited-write)
-* [Limited Read](wiki/general/limited-read)
+* [Arbitrary Write](https://github.com/nnewram/pwn-tips-and-tricks/wiki/general/arbitrary-write.md)
+* [Arbitrary Read](https://github.com/nnewram/pwn-tips-and-tricks/wiki/general/arbitrary-read.md)
+* [Limited Write](https://github.com/nnewram/pwn-tips-and-tricks/wiki/general/limited-write.md)
+* [Limited Read](https://github.com/nnewram/pwn-tips-and-tricks/wiki/general/limited-read.md)
 
 ## Bypassing Protections
-* [PIE](wiki/protections/bypassing-PIE)
-* [ASLR](wiki/protections/bypassing-ASLR)
-* [RELRO](wiki/protections/bypassing-RELRO)
-* [canary](wiki/protections/bypassing-canary)
-* [seccomp](wiki/protections/bypassing-seccomp)
-* [Combinations](wiki/protections/bypassing-multiple-protections)
+* [PIE](https://github.com/nnewram/pwn-tips-and-tricks/wiki/protections/bypassing-PIE)
+* [ASLR](https://github.com/nnewram/pwn-tips-and-tricks/wiki/protections/bypassing-ASLR)
+* [RELRO](https://github.com/nnewram/pwn-tips-and-tricks/wiki/protections/bypassing-RELRO)
+* [canary](https://github.com/nnewram/pwn-tips-and-tricks/wiki/protections/bypassing-canary)
+* [seccomp](https://github.com/nnewram/pwn-tips-and-tricks/wiki/protections/bypassing-seccomp)
+* [Combinations](https://github.com/nnewram/pwn-tips-and-tricks/wiki/protections/bypassing-multiple-protections)
 
 ## Heap Topics
 * [Good Sources](https://github.com/shellphish/how2heap)
-* [Leaking Libc](wiki/heap/leaking-libc)
-* [Use After Free](wiki/heap/uaf)
-* [Double Free](wiki/heap/double-free)
-* [Exploiting malloc](wiki/heap/exploiting-malloc)
+* [Leaking Libc](https://github.com/nnewram/pwn-tips-and-tricks/wiki/heap/leaking-libc)
+* [Use After Free](https://github.com/nnewram/pwn-tips-and-tricks/wiki/heap/uaf)
+* [Double Free](https://github.com/nnewram/pwn-tips-and-tricks/wiki/heap/double-free)
+* [Exploiting malloc](https://github.com/nnewram/pwn-tips-and-tricks/wiki/heap/exploiting-malloc)
 
 ## Format String
-* [General format string exploit](wiki/format-string/format-string-exploit)
-* [32 Bit](wiki/format-string/32bit)
-* [64 Bit](wiki/format-string/64bit)
+* [General format string exploit](https://github.com/nnewram/pwn-tips-and-tricks/wiki/format-string/format-string-exploit)
+* [32 Bit](https://github.com/nnewram/pwn-tips-and-tricks/wiki/format-string/32bit)
+* [64 Bit](https://github.com/nnewram/pwn-tips-and-tricks/wiki/format-string/64bit)
 
 ## Finishing an exploit
-* [Executable Stack](wiki/endgame/execstack)
-* [ROP](wiki/endgame/return-oriented-programming)
-* [GOT](wiki/endgame/global-offset-table)
-* [One Shot Gadgets](wiki/endgame/the-holy-grail)
+* [Executable Stack](https://github.com/nnewram/pwn-tips-and-tricks/wiki/endgame/execstack)
+* [ROP](https://github.com/nnewram/pwn-tips-and-tricks/wiki/endgame/return-oriented-programming)
+* [GOT](https://github.com/nnewram/pwn-tips-and-tricks/wiki/endgame/global-offset-table)
+* [One Shot Gadgets](https://github.com/nnewram/pwn-tips-and-tricks/wiki/endgame/the-holy-grail)
 
 ## Misc
-* [the Fall of mmap](wiki/misc/abusing-mmap)
-* [Predicting Randomness](wiki/misc/predicting-random)
+* [the Fall of mmap](https://github.com/nnewram/pwn-tips-and-tricks/wiki/misc/abusing-mmap)
+* [Predicting Randomness](https://github.com/nnewram/pwn-tips-and-tricks/wiki/misc/predicting-random)
