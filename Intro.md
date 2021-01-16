@@ -7,37 +7,37 @@ In this handbook several topics will be covered, the goal is to put as much info
 in a dense collection that is easy to come back to.
 
 ## General Topics
-* [Arbitrary Write](https://github.com/nnewram/pwn-tips-and-tricks/wiki/general/arbitrary-write)
-* [Arbitrary Read](https://github.com/nnewram/pwn-tips-and-tricks/wiki/general/arbitrary-read)
-* [Limited Write](https://github.com/nnewram/pwn-tips-and-tricks/wiki/general/limited-write)
-* [Limited Read](https://github.com/nnewram/pwn-tips-and-tricks/wiki/general/limited-read)
+* [Arbitrary Write](https://github.com/nnewram/pwn-tips-and-tricks/wiki/arbitrary-write)
+* [Arbitrary Read](https://github.com/nnewram/pwn-tips-and-tricks/wiki/arbitrary-read)
+* [Limited Write](https://github.com/nnewram/pwn-tips-and-tricks/wiki/limited-write)
+* [Limited Read](https://github.com/nnewram/pwn-tips-and-tricks/wiki/limited-read)
 
 ## Bypassing Protections
-* [PIE](https://github.com/nnewram/pwn-tips-and-tricks/wiki/protections/bypassing-PIE)
-* [ASLR](https://github.com/nnewram/pwn-tips-and-tricks/wiki/protections/bypassing-ASLR)
-* [RELRO](https://github.com/nnewram/pwn-tips-and-tricks/wiki/protections/bypassing-RELRO)
-* [canary](https://github.com/nnewram/pwn-tips-and-tricks/wiki/protections/bypassing-canary)
-* [seccomp](https://github.com/nnewram/pwn-tips-and-tricks/wiki/protections/bypassing-seccomp)
-* [Combinations](https://github.com/nnewram/pwn-tips-and-tricks/wiki/protections/bypassing-multiple-protections)
+* [PIE](https://github.com/nnewram/pwn-tips-and-tricks/wiki/bypassing-PIE)
+* [ASLR](https://github.com/nnewram/pwn-tips-and-tricks/wiki/bypassing-ASLR)
+* [RELRO](https://github.com/nnewram/pwn-tips-and-tricks/wiki/bypassing-RELRO)
+* [canary](https://github.com/nnewram/pwn-tips-and-tricks/wiki/bypassing-canary)
+* [seccomp](https://github.com/nnewram/pwn-tips-and-tricks/wiki/bypassing-seccomp)
+* [Combinations](https://github.com/nnewram/pwn-tips-and-tricks/wiki/bypassing-multiple-protections)
 
 ## Heap Topics
 * [Good Sources](https://github.com/shellphish/how2heap)
-* [Leaking Libc](https://github.com/nnewram/pwn-tips-and-tricks/wiki/heap/leaking-libc)
-* [Use After Free](https://github.com/nnewram/pwn-tips-and-tricks/wiki/heap/uaf)
-* [Double Free](https://github.com/nnewram/pwn-tips-and-tricks/wiki/heap/double-free)
-* [Exploiting malloc](https://github.com/nnewram/pwn-tips-and-tricks/wiki/heap/exploiting-malloc)
+* [Leaking Libc](https://github.com/nnewram/pwn-tips-and-tricks/wiki/leaking-libc)
+* [Use After Free](https://github.com/nnewram/pwn-tips-and-tricks/wiki/uaf)
+* [Double Free](https://github.com/nnewram/pwn-tips-and-tricks/wiki/double-free)
+* [Exploiting malloc](https://github.com/nnewram/pwn-tips-and-tricks/wiki/exploiting-malloc)
 
 ## Format String
-* [General format string exploit](https://github.com/nnewram/pwn-tips-and-tricks/wiki/format-string/format-string-exploit)
-* [32 Bit](https://github.com/nnewram/pwn-tips-and-tricks/wiki/format-string/32bit)
-* [64 Bit](https://github.com/nnewram/pwn-tips-and-tricks/wiki/format-string/64bit)
+* [General format string exploit](https://github.com/nnewram/pwn-tips-and-tricks/wiki/format-string-exploit)
+* [32 Bit](https://github.com/nnewram/pwn-tips-and-tricks/wiki/32bit)
+* [64 Bit](https://github.com/nnewram/pwn-tips-and-tricks/wiki/64bit)
 
 ## Finishing an exploit
-* [Executable Stack](https://github.com/nnewram/pwn-tips-and-tricks/wiki/endgame/execstack)
-* [ROP](https://github.com/nnewram/pwn-tips-and-tricks/wiki/endgame/return-oriented-programming)
-* [GOT](https://github.com/nnewram/pwn-tips-and-tricks/wiki/endgame/global-offset-table)
-* [One Shot Gadgets](https://github.com/nnewram/pwn-tips-and-tricks/wiki/endgame/the-holy-grail)
+* [Executable Stack](https://github.com/nnewram/pwn-tips-and-tricks/wiki/execstack)
+* [ROP](https://github.com/nnewram/pwn-tips-and-tricks/wiki/return-oriented-programming)
+* [GOT](https://github.com/nnewram/pwn-tips-and-tricks/wiki/global-offset-table)
+* [One Shot Gadgets](https://github.com/nnewram/pwn-tips-and-tricks/wiki/the-holy-grail)
 
 ## Misc
-* [the Fall of mmap](https://github.com/nnewram/pwn-tips-and-tricks/wiki/misc/abusing-mmap)
-* [Predicting Randomness](https://github.com/nnewram/pwn-tips-and-tricks/wiki/misc/predicting-random)
+* [the Fall of mmap](https://github.com/nnewram/pwn-tips-and-tricks/wiki/abusing-mmap)
+* [Predicting Randomness](https://github.com/nnewram/pwn-tips-and-tricks/wiki/predicting-random)
