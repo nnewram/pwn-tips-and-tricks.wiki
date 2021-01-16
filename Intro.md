@@ -7,10 +7,10 @@ In this handbook several topics will be covered, the goal is to put as much info
 in a dense collection that is easy to come back to.
 
 ## General Topics
-* [Arbitrary Write](https://github.com/nnewram/pwn-tips-and-tricks/wiki/general/arbitrary-write.md)
-* [Arbitrary Read](https://github.com/nnewram/pwn-tips-and-tricks/wiki/general/arbitrary-read.md)
-* [Limited Write](https://github.com/nnewram/pwn-tips-and-tricks/wiki/general/limited-write.md)
-* [Limited Read](https://github.com/nnewram/pwn-tips-and-tricks/wiki/general/limited-read.md)
+* [Arbitrary Write](https://github.com/nnewram/pwn-tips-and-tricks/wiki/general/arbitrary-write)
+* [Arbitrary Read](https://github.com/nnewram/pwn-tips-and-tricks/wiki/general/arbitrary-read)
+* [Limited Write](https://github.com/nnewram/pwn-tips-and-tricks/wiki/general/limited-write)
+* [Limited Read](https://github.com/nnewram/pwn-tips-and-tricks/wiki/general/limited-read)
 
 ## Bypassing Protections
 * [PIE](https://github.com/nnewram/pwn-tips-and-tricks/wiki/protections/bypassing-PIE)
